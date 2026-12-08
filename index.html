@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denis Muradov Projects</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1220);--ink:light-dark(#141821,#e8ecf4);--mute:light-dark(#4d5567,#a3adc2);--navy:#1f3864;--pale:light-dark(#eaf0fa,#16203a);--rule:light-dark(#cfd7e6,#2a3552);--acc:light-dark(#c8412a,#ff8a70);--card:light-dark(#ffffff,#111a2e);--hi:light-dark(#1f3864,#9db8ea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{background:var(--navy);color:#fff}
+.mast .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
+.mast h1{font-size:clamp(36px,5vw,50px)}
+.mast .who{font-size:15px;color:#b9c6df;margin:0 0 10px}
+.mast .lede{font-size:17px;color:#dfe6f3;margin:14px 0 0;max-width:56ch}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.3)}
+.figs div{padding:12px 12px 0 0}
+.figs b{display:block;font:700 clamp(28px,3.4vw,36px)/1.1 "Libre Caslon Text",Georgia,serif;white-space:nowrap}
+.figs span{font-size:13px;color:#c5d0e4}
+@media(max-width:760px){.mast .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band mast">
+  <div class="wrap">
+    <div>
+      <p class="who">B.Sc. Business Administration · Frankfurt School of Finance &amp; Management</p>
+      <h1>Denis Muradov: projects</h1>
+      <p class="lede">I build software with AI-assisted coding: study apps for my Bachelor intake, and a desktop app that turns market data and world news into daily briefings.</p>
+    </div>
+    <div class="figs" aria-label="Key figures">
+      <div><b>6</b><span>course study apps</span></div>
+      <div><b>350+</b><span>students using them</span></div>
+      <div><b>32</b><span>AI agents behind P/L</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.sec h2{font-size:clamp(28px,3.4vw,38px)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--mute);margin:8px 0 0}
+.meta span{white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:22px;align-items:start}
+.two p{margin:0 0 14px;max-width:62ch}
+.courses{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0;padding:0;list-style:none}
+.courses li{border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:15px;white-space:nowrap}
+.box{background:var(--pale);border-radius:10px;padding:18px 20px}
+.box h3{font-size:19px;margin-bottom:10px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:4px 0}
+.box small{display:block;color:var(--mute);font-size:13px;margin-top:12px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band sec">
+  <div class="wrap">
+    <h2>Study apps for the Bachelor intake</h2>
+    <p class="meta"><span>10.2026 – present</span><span>Used by 350+ students</span></p>
+    <div class="two">
+      <div>
+        <p>For each course I turn the lecture slides into a complete revision app that runs in any browser, works offline and remembers each student's progress. I share them with the whole intake and keep adding content through the semester.</p>
+        <ul class="courses" aria-label="Courses covered">
+          <li>Analytical Thinking &amp; Critical Reasoning</li>
+          <li>Financial Accounting</li>
+          <li>Principles of Management</li>
+          <li>Mathematics</li>
+          <li>Python</li>
+          <li>Excel</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>In every app</h3>
+        <ul>
+          <li>Notes for each lecture, explained in simple words first</li>
+          <li>Flashcards that track what a student already knows</li>
+          <li>Full practice exams in the real format, plus a list of past mistakes</li>
+          <li>A searchable glossary and a day-by-day study plan to the exam</li>
+        </ul>
+        <small>Example: the Critical Reasoning app has 9 lectures, 559 flashcards and 6 full practice exams.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plb{background:var(--pale)}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr) 30px minmax(0,1fr);margin-top:24px}
+.col{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+.col.mid{border:2px solid var(--hi)}
+.col h3{font-size:18px;margin-bottom:8px}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:7px 0;border-top:1px solid var(--rule);font-size:15px}
+.col li:first-child{border-top:0}
+.arr{display:flex;align-items:center;justify-content:center;color:var(--acc);font-size:22px}
+.arr::before{content:"→"}
+.plb .note{margin:20px 0 0;max-width:70ch}
+@media(max-width:860px){.flow{grid-template-columns:1fr}.arr{height:30px}.arr::before{content:"↓"}}
+</style>
+<section class="band sec plb">
+  <div class="wrap">
+    <h2>P/L: market research and world news app</h2>
+    <p class="meta"><span>Personal project</span><span>11.2026 – present</span><span>React, Electron, Python</span><span>32 AI agents built and run it</span></p>
+    <div class="flow" role="group" aria-label="How P/L works">
+      <div class="col">
+        <h3>It reads</h3>
+        <ul>
+          <li>Live currency and market prices</li>
+          <li>Economic calendar and central bank news</li>
+          <li>Major world news outlets, by topic</li>
+          <li>IMF figures on the major economies</li>
+        </ul>
+      </div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="col mid">
+        <h3>AI agents analyse</h3>
+        <ul>
+          <li>Technical, macro, sentiment and risk analysts</li>
+          <li>A bull and a bear agent who debate</li>
+          <li>A reviewer who gives one joint view</li>
+          <li>News agents who summarise each topic</li>
+        </ul>
+      </div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="col">
+        <h3>I get</h3>
+        <ul>
+          <li>A morning brief each day</li>
+          <li>A daily world news rundown</li>
+          <li>Economies at a glance: growth, inflation, debt, markets</li>
+          <li>A scorecard of which agents were right</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">The app picks a faster or stronger AI model to match each task and logs the cost of every call, so it stays cheap to run.</p>
+  </div>
+</section>
+
+<style>
+footer{background:var(--navy);color:#dfe6f3}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;align-items:baseline}
+footer b{font:700 20px "Libre Caslon Text",Georgia,serif;color:#fff}
+footer p{margin:0;font-size:15px}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <b>Denis Muradov</b>
+    <p>Frankfurt School of Finance &amp; Management · Frankfurt am Main</p>
+    <p>Contact details are on my CV.</p>
+  </div>
+</footer>
+</body>
+</html>
